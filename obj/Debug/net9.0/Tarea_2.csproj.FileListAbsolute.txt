@@ -1,0 +1,14 @@
+D:\Repos\Progra 2\Tarea_2\Tarea_2\bin\Debug\net9.0\Tarea_2.exe
+D:\Repos\Progra 2\Tarea_2\Tarea_2\bin\Debug\net9.0\Tarea_2.deps.json
+D:\Repos\Progra 2\Tarea_2\Tarea_2\bin\Debug\net9.0\Tarea_2.runtimeconfig.json
+D:\Repos\Progra 2\Tarea_2\Tarea_2\bin\Debug\net9.0\Tarea_2.dll
+D:\Repos\Progra 2\Tarea_2\Tarea_2\bin\Debug\net9.0\Tarea_2.pdb
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.AssemblyInfoInputs.cache
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.AssemblyInfo.cs
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.csproj.CoreCompileInputs.cache
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.dll
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\refint\Tarea_2.dll
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.pdb
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\Tarea_2.genruntimeconfig.cache
+D:\Repos\Progra 2\Tarea_2\Tarea_2\obj\Debug\net9.0\ref\Tarea_2.dll
